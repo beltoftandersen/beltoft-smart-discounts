@@ -1,0 +1,81 @@
+/**
+ * Beltoft Smart Discounts — Frontend styles.
+ *
+ * @package SmartDiscounts
+ */
+
+/* ── Sale badge ─────────────────────────────── */
+.bsdisc-sale-badge {
+	background: #d63638;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 700;
+	padding: 4px 8px;
+	border-radius: 3px;
+	display: inline-block;
+	text-transform: uppercase;
+}
+
+/* ── Bulk pricing table ─────────────────────── */
+.bsdisc-bulk-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 16px 0;
+	font-size: 14px;
+}
+
+.bsdisc-bulk-table-note {
+	margin: 12px 0 6px;
+	font-size: 13px;
+	color: #646970;
+}
+
+.bsdisc-bulk-table caption {
+	text-align: left;
+	font-weight: 600;
+	margin-bottom: 8px;
+	font-size: 15px;
+}
+
+.bsdisc-bulk-table th,
+.bsdisc-bulk-table td {
+	padding: 8px 12px;
+	border: 1px solid #ddd;
+	text-align: center;
+}
+
+.bsdisc-bulk-table th {
+	background: #f7f7f7;
+	font-weight: 600;
+}
+
+.bsdisc-bulk-table tr.bsdisc-tier-active {
+	background: #edf7ed;
+	font-weight: 600;
+}
+
+/* ── You-saved banner ───────────────────────── */
+.bsdisc-savings-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.bsdisc-savings-row th,
+.bsdisc-savings-row td {
+	padding: 10px 0;
+}
+
+.bsdisc-savings-row th {
+	font-weight: normal;
+}
+
+.bsdisc-savings-amount {
+	color: #00a32a;
+	font-weight: 700;
+	font-size: 15px;
+}
+
+.bsdisc-savings-inline {
+	margin: 10px 0;
+}

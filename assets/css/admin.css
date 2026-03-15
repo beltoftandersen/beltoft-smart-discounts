@@ -1,0 +1,129 @@
+/**
+ * Beltoft Smart Discounts — Admin styles.
+ *
+ * @package SmartDiscounts
+ */
+
+/* ── Dashboard cards ────────────────────────── */
+.bsdisc-dashboard-cards {
+	display: flex;
+	gap: 16px;
+	flex-wrap: wrap;
+	margin-bottom: 24px;
+}
+
+.bsdisc-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 20px 24px;
+	min-width: 200px;
+	flex: 1;
+}
+
+.bsdisc-card h3 {
+	margin: 0 0 8px;
+	font-size: 14px;
+	color: #646970;
+	font-weight: 400;
+}
+
+.bsdisc-card .bsdisc-card-value {
+	font-size: 28px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+/* ── Rule form ──────────────────────────────── */
+.bsdisc-rule-form {
+	max-width: 800px;
+}
+
+.bsdisc-rule-form .form-table th {
+	width: 200px;
+}
+
+.bsdisc-rule-form .description {
+	color: #646970;
+	font-style: italic;
+}
+
+/* ── Inline field group spacing ─────────────── */
+.bsdisc-field-inline-group > label {
+	display: block;
+	margin-bottom: 8px;
+}
+
+/* ── Conditional field visibility ───────────── */
+.bsdisc-field-row {
+	display: none;
+}
+
+.bsdisc-field-row.bsdisc-visible {
+	display: table-row;
+}
+
+/* ── Repeatable tier rows ───────────────────── */
+.bsdisc-tiers-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.bsdisc-tiers-table th,
+.bsdisc-tiers-table td {
+	padding: 6px 8px;
+	text-align: left;
+	border-bottom: 1px solid #e0e0e0;
+}
+
+.bsdisc-tiers-table input {
+	width: 100px;
+}
+
+.bsdisc-tiers-table .bsdisc-remove-tier {
+	color: #b32d2e;
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.bsdisc-tiers-table .bsdisc-remove-tier:hover {
+	color: #a00;
+}
+
+.bsdisc-add-tier {
+	margin-top: 8px;
+}
+
+/* ── Status badges ──────────────────────────── */
+.bsdisc-status-active {
+	color: #00a32a;
+	font-weight: 600;
+}
+
+.bsdisc-status-inactive {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.bsdisc-status-scheduled {
+	color: #dba617;
+	font-weight: 600;
+}
+
+/* ── Top rules table ────────────────────────── */
+.bsdisc-top-rules-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.bsdisc-top-rules-table th,
+.bsdisc-top-rules-table td {
+	padding: 8px 12px;
+	text-align: left;
+	border-bottom: 1px solid #e0e0e0;
+}
+
+.bsdisc-top-rules-table th {
+	background: #f6f7f7;
+	font-weight: 600;
+}
