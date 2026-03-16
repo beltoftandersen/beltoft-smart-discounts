@@ -30,7 +30,7 @@ msgstr ""
 #. Description of the plugin
 #: beltoft-smart-discounts.php
 msgid "Dynamic discount rules for WooCommerce — percentage, fixed, bulk tiers, cart-total, and category pricing."
-msgstr "Regras de desconto dinâmicas para WooCommerce — percentagem, valor fixo, escalões por quantidade, total do carrinho e preços por categoria."
+msgstr "Regras de desconto dinâmicas para WooCommerce — percentagem, valor fixo, níveis por quantidade, total do carrinho e preços por categoria."
 
 #. Author of the plugin
 #: beltoft-smart-discounts.php
@@ -149,8 +149,8 @@ msgstr "Eliminar esta regra?"
 #, php-format
 msgid "%d tier"
 msgid_plural "%d tiers"
-msgstr[0] "%d escalão"
-msgstr[1] "%d escalões"
+msgstr[0] "%d nível"
+msgstr[1] "%d níveis"
 
 #: src/Admin/RulesListTable.php:171
 #: src/Admin/RulesTab.php:350
@@ -222,7 +222,7 @@ msgstr "Desconto de Valor Fixo"
 
 #: src/Admin/RulesTab.php:266
 msgid "Bulk / Quantity Tiers"
-msgstr "Escalões por Quantidade"
+msgstr "Níveis por Quantidade"
 
 #: src/Admin/RulesTab.php:267
 msgid "Cart Total Discount"
@@ -291,7 +291,7 @@ msgstr "Excluir Produtos"
 
 #: src/Admin/RulesTab.php:428
 msgid "Quantity Tiers"
-msgstr "Escalões de Quantidade"
+msgstr "Níveis de Quantidade"
 
 #: src/Admin/RulesTab.php:433
 msgid "Min Qty"
@@ -308,11 +308,11 @@ msgstr "Valor"
 #: src/Admin/RulesTab.php:463
 #: src/Admin/RulesTab.php:497
 msgid "Add Tier"
-msgstr "Adicionar Escalão"
+msgstr "Adicionar Nível"
 
 #: src/Admin/RulesTab.php:469
 msgid "Cart Total Tiers"
-msgstr "Escalões por Total do Carrinho"
+msgstr "Níveis por Total do Carrinho"
 
 #: src/Admin/RulesTab.php:474
 msgid "Min Total ($)"
@@ -448,7 +448,7 @@ msgstr "Apresentação"
 
 #: src/Admin/SettingsTab.php:59
 msgid "Sale Badge"
-msgstr "Etiqueta de Promoção"
+msgstr "Emblema de Promoção"
 
 #: src/Admin/SettingsTab.php:62
 msgid "Show \"SALE\" text"
@@ -460,11 +460,11 @@ msgstr "Mostrar percentagem de desconto"
 
 #: src/Admin/SettingsTab.php:64
 msgid "No badge"
-msgstr "Sem etiqueta"
+msgstr "Sem emblema"
 
 #: src/Admin/SettingsTab.php:69
 msgid "Sale Badge Display Mode"
-msgstr "Modo de Apresentação da Etiqueta"
+msgstr "Modo de Apresentação da Emblema"
 
 #: src/Admin/SettingsTab.php:72
 #: src/Admin/SettingsTab.php:126
@@ -483,35 +483,35 @@ msgstr "Automático + shortcode"
 
 #: src/Admin/SettingsTab.php:76
 msgid "Use \"Shortcode only\" for page builders/blocks to avoid duplicate badge placement."
-msgstr "Use \"Apenas shortcode\" em construtores de páginas/blocos para evitar etiquetas duplicadas."
+msgstr "Use \"Apenas shortcode\" em construtores de páginas/blocos para evitar emblemas duplicadas."
 
 #: src/Admin/SettingsTab.php:80
 msgid "Show Sale Badge on Shop/Archive Pages"
-msgstr "Mostrar Etiqueta nas Páginas de Loja/Arquivo"
+msgstr "Mostrar Emblema nas Páginas de Loja/Arquivo"
 
 #: src/Admin/SettingsTab.php:84
 msgid "Automatically show the Smart Discounts sale badge in product loops."
-msgstr "Mostrar automaticamente a etiqueta de promoção nos listagens de produtos."
+msgstr "Mostrar automaticamente a emblema de promoção nos listagens de produtos."
 
 #: src/Admin/SettingsTab.php:89
 msgid "Show Sale Badge on Single Product Page"
-msgstr "Mostrar Etiqueta na Página do Produto"
+msgstr "Mostrar Emblema na Página do Produto"
 
 #: src/Admin/SettingsTab.php:93
 msgid "Automatically show the Smart Discounts sale badge on the single product page."
-msgstr "Mostrar automaticamente a etiqueta de promoção na página individual do produto."
+msgstr "Mostrar automaticamente a emblema de promoção na página individual do produto."
 
 #: src/Admin/SettingsTab.php:98
 msgid "Badge Text"
-msgstr "Texto da Etiqueta"
+msgstr "Texto da Emblema"
 
 #: src/Admin/SettingsTab.php:101
 msgid "Text for \"sale\" badge style."
-msgstr "Texto para o estilo de etiqueta \"promoção\"."
+msgstr "Texto para o estilo de emblema \"promoção\"."
 
 #: src/Admin/SettingsTab.php:105
 msgid "Percent Badge Text"
-msgstr "Texto da Etiqueta de Percentagem"
+msgstr "Texto da Emblema de Percentagem"
 
 #: src/Admin/SettingsTab.php:108
 msgid "Use {percent} as placeholder. Example: {percent}% OFF"
@@ -519,15 +519,15 @@ msgstr "Use {percent} como marcador. Exemplo: {percent}% DESC."
 
 #: src/Admin/SettingsTab.php:112
 msgid "Badge Shortcode"
-msgstr "Shortcode da Etiqueta"
+msgstr "Shortcode da Emblema"
 
 #: src/Admin/SettingsTab.php:114
 msgid "To display the sale badge in a custom location, use the shortcode:"
-msgstr "Para apresentar a etiqueta de promoção num local personalizado, use o shortcode:"
+msgstr "Para apresentar a emblema de promoção num local personalizado, use o shortcode:"
 
 #: src/Admin/SettingsTab.php:116
 msgid "Use in product templates/builders (including archive loops) to render the Smart Discounts sale badge for the current product context."
-msgstr "Utilize em templates/construtores de produtos (incluindo listagens) para apresentar a etiqueta de promoção no contexto do produto atual."
+msgstr "Utilize em templates/construtores de produtos (incluindo listagens) para apresentar a emblema de promoção no contexto do produto atual."
 
 #: src/Admin/SettingsTab.php:118
 msgid "Use product_id when the shortcode is rendered outside a product context."
@@ -672,7 +672,7 @@ msgstr "%s de desconto"
 #: src/Frontend/Shortcode.php:227
 #, php-format
 msgid "Volume pricing with %d tiers"
-msgstr "Preço por volume com %d escalões"
+msgstr "Preço por volume com %d níveis"
 
 #: src/Frontend/Shortcode.php:230
 msgid "Discount based on cart total"
