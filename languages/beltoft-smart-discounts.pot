@@ -1,0 +1,682 @@
+# Copyright (C) 2026 beltoft.net
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Beltoft Smart Discounts for WooCommerce 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/beltoft-smart-discounts\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-16T07:27:46+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: beltoft-smart-discounts\n"
+
+#. Plugin Name of the plugin
+#: beltoft-smart-discounts.php
+msgid "Beltoft Smart Discounts for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: beltoft-smart-discounts.php
+msgid "https://beltoft.net/plugins/beltoft-smart-discounts/"
+msgstr ""
+
+#. Description of the plugin
+#: beltoft-smart-discounts.php
+msgid "Dynamic discount rules for WooCommerce — percentage, fixed, bulk tiers, cart-total, and category pricing."
+msgstr ""
+
+#. Author of the plugin
+#: beltoft-smart-discounts.php
+msgid "beltoft.net"
+msgstr ""
+
+#. Author URI of the plugin
+#: beltoft-smart-discounts.php
+msgid "https://beltoft.net/"
+msgstr ""
+
+#: beltoft-smart-discounts.php:49
+msgid "Smart Discounts for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+
+#: beltoft-smart-discounts.php:84
+#: src/Admin/AdminPage.php:44
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/AdminPage.php:29
+#: src/Admin/AdminPage.php:63
+msgid "Smart Discounts"
+msgstr ""
+
+#: src/Admin/AdminPage.php:30
+msgid "Discounts"
+msgstr ""
+
+#: src/Admin/AdminPage.php:42
+msgid "Dashboard"
+msgstr ""
+
+#: src/Admin/AdminPage.php:43
+msgid "Discount Rules"
+msgstr ""
+
+#: src/Admin/DashboardTab.php:28
+msgid "Active Rules"
+msgstr ""
+
+#: src/Admin/DashboardTab.php:32
+msgid "Savings This Month"
+msgstr ""
+
+#: src/Admin/DashboardTab.php:38
+msgid "Top Performing Rules"
+msgstr ""
+
+#: src/Admin/DashboardTab.php:42
+msgid "Rule"
+msgstr ""
+
+#: src/Admin/DashboardTab.php:43
+#: src/Admin/RulesListTable.php:42
+#: src/Admin/RulesTab.php:435
+msgid "Type"
+msgstr ""
+
+#: src/Admin/DashboardTab.php:44
+msgid "Times Used"
+msgstr ""
+
+#: src/Admin/DashboardTab.php:58
+msgid "No discount rules have been used yet."
+msgstr ""
+
+#: src/Admin/RulesListTable.php:41
+#: src/Admin/RulesTab.php:303
+msgid "Title"
+msgstr ""
+
+#: src/Admin/RulesListTable.php:43
+msgid "Discount"
+msgstr ""
+
+#: src/Admin/RulesListTable.php:44
+#: src/Admin/RulesTab.php:344
+msgid "Applies To"
+msgstr ""
+
+#: src/Admin/RulesListTable.php:45
+#: src/Admin/RulesTab.php:503
+msgid "Schedule"
+msgstr ""
+
+#: src/Admin/RulesListTable.php:46
+#: src/Admin/RulesTab.php:532
+msgid "Priority"
+msgstr ""
+
+#: src/Admin/RulesListTable.php:47
+#: src/Admin/RulesTab.php:552
+msgid "Status"
+msgstr ""
+
+#: src/Admin/RulesListTable.php:48
+msgid "Usage"
+msgstr ""
+
+#: src/Admin/RulesListTable.php:74
+#: src/Admin/RulesListTable.php:119
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/RulesListTable.php:118
+msgid "Edit"
+msgstr ""
+
+#: src/Admin/RulesListTable.php:119
+msgid "Delete this rule?"
+msgstr ""
+
+#. translators: %d: number of tiers
+#: src/Admin/RulesListTable.php:155
+#, php-format
+msgid "%d tier"
+msgid_plural "%d tiers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/RulesListTable.php:171
+#: src/Admin/RulesTab.php:350
+msgid "All Products"
+msgstr ""
+
+#. translators: %d: number of products
+#: src/Admin/RulesListTable.php:175
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of categories
+#: src/Admin/RulesListTable.php:179
+#, php-format
+msgid "%d category"
+msgid_plural "%d categories"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/RulesListTable.php:193
+msgid "Always"
+msgstr ""
+
+#. translators: %s: start date
+#: src/Admin/RulesListTable.php:199
+#, php-format
+msgid "From: %s"
+msgstr ""
+
+#. translators: %s: end date
+#: src/Admin/RulesListTable.php:203
+#, php-format
+msgid "Until: %s"
+msgstr ""
+
+#: src/Admin/RulesTab.php:54
+#: src/Admin/RulesTab.php:81
+#: src/Admin/RulesTab.php:104
+msgid "Security check failed."
+msgstr ""
+
+#: src/Admin/RulesTab.php:159
+msgid "Rule(s) deleted."
+msgstr ""
+
+#: src/Admin/RulesTab.php:164
+#: src/Admin/RulesTab.php:288
+msgid "Add New Rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:178
+msgid "Search Rules"
+msgstr ""
+
+#: src/Admin/RulesTab.php:220
+msgid "Rule saved."
+msgstr ""
+
+#: src/Admin/RulesTab.php:264
+msgid "Percentage Discount"
+msgstr ""
+
+#: src/Admin/RulesTab.php:265
+msgid "Fixed Amount Discount"
+msgstr ""
+
+#: src/Admin/RulesTab.php:266
+msgid "Bulk / Quantity Tiers"
+msgstr ""
+
+#: src/Admin/RulesTab.php:267
+msgid "Cart Total Discount"
+msgstr ""
+
+#: src/Admin/RulesTab.php:286
+msgid "Back to Rules"
+msgstr ""
+
+#: src/Admin/RulesTab.php:288
+msgid "Edit Rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:309
+msgid "Discount Type"
+msgstr ""
+
+#: src/Admin/RulesTab.php:321
+msgid "Discount Value"
+msgstr ""
+
+#: src/Admin/RulesTab.php:324
+msgid "Percentage (%) or fixed amount ($) depending on type."
+msgstr ""
+
+#: src/Admin/RulesTab.php:330
+msgid "Quantity Range"
+msgstr ""
+
+#: src/Admin/RulesTab.php:332
+msgid "Min Qty:"
+msgstr ""
+
+#: src/Admin/RulesTab.php:335
+msgid "Max Qty:"
+msgstr ""
+
+#: src/Admin/RulesTab.php:338
+msgid "Used by quantity-based rules. 0 for max means no upper limit."
+msgstr ""
+
+#: src/Admin/RulesTab.php:351
+msgid "Specific Products"
+msgstr ""
+
+#: src/Admin/RulesTab.php:352
+msgid "Specific Categories"
+msgstr ""
+
+#: src/Admin/RulesTab.php:366
+msgid "Products"
+msgstr ""
+
+#: src/Admin/RulesTab.php:368
+#: src/Admin/RulesTab.php:413
+msgid "Search for products&hellip;"
+msgstr ""
+
+#: src/Admin/RulesTab.php:383
+msgid "Categories"
+msgstr ""
+
+#: src/Admin/RulesTab.php:411
+msgid "Exclude Products"
+msgstr ""
+
+#: src/Admin/RulesTab.php:428
+msgid "Quantity Tiers"
+msgstr ""
+
+#: src/Admin/RulesTab.php:433
+msgid "Min Qty"
+msgstr ""
+
+#: src/Admin/RulesTab.php:434
+msgid "Max Qty"
+msgstr ""
+
+#: src/Admin/RulesTab.php:436
+msgid "Value"
+msgstr ""
+
+#: src/Admin/RulesTab.php:463
+#: src/Admin/RulesTab.php:497
+msgid "Add Tier"
+msgstr ""
+
+#: src/Admin/RulesTab.php:469
+msgid "Cart Total Tiers"
+msgstr ""
+
+#: src/Admin/RulesTab.php:474
+msgid "Min Total ($)"
+msgstr ""
+
+#: src/Admin/RulesTab.php:475
+msgid "Max Total ($)"
+msgstr ""
+
+#: src/Admin/RulesTab.php:476
+msgid "Discount ($)"
+msgstr ""
+
+#: src/Admin/RulesTab.php:505
+msgid "Start:"
+msgstr ""
+
+#: src/Admin/RulesTab.php:508
+msgid "End:"
+msgstr ""
+
+#: src/Admin/RulesTab.php:511
+msgid "Leave empty for no time restriction."
+msgstr ""
+
+#: src/Admin/RulesTab.php:517
+msgid "Usage Limits"
+msgstr ""
+
+#: src/Admin/RulesTab.php:519
+msgid "Total limit:"
+msgstr ""
+
+#: src/Admin/RulesTab.php:522
+msgid "Per customer:"
+msgstr ""
+
+#: src/Admin/RulesTab.php:525
+msgid "0 = unlimited."
+msgstr ""
+
+#: src/Admin/RulesTab.php:526
+msgid "Per customer is tracked by account ID for logged-in customers, and by billing email for guests."
+msgstr ""
+
+#: src/Admin/RulesTab.php:535
+msgid "Lower number = higher priority."
+msgstr ""
+
+#: src/Admin/RulesTab.php:541
+msgid "Stacking"
+msgstr ""
+
+#: src/Admin/RulesTab.php:544
+msgid "Stackable"
+msgstr ""
+
+#: src/Admin/RulesTab.php:545
+msgid "Exclusive (not combined)"
+msgstr ""
+
+#: src/Admin/RulesTab.php:555
+msgid "Active"
+msgstr ""
+
+#: src/Admin/RulesTab.php:556
+msgid "Inactive"
+msgstr ""
+
+#: src/Admin/RulesTab.php:564
+msgid "Update Rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:564
+msgid "Create Rule"
+msgstr ""
+
+#: src/Admin/RulesTab.php:660
+msgid "Rules targeting specific categories require at least one selected category."
+msgstr ""
+
+#: src/Admin/RulesTab.php:664
+msgid "Bundle rules require at least one selected product."
+msgstr ""
+
+#: src/Admin/RulesTab.php:668
+msgid "BOGO and Cart Item Count rules require a minimum quantity of at least 1."
+msgstr ""
+
+#: src/Admin/RulesTab.php:674
+msgid "User Role Discount rules require a selected role."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:24
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:32
+msgid "General"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:35
+msgid "Enable Discounts"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:39
+msgid "Enable discount rules on the storefront"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:44
+msgid "Stacking Behavior"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:47
+msgid "Best discount only"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:48
+msgid "Stack all applicable"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:49
+msgid "First match only"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:51
+msgid "How to handle multiple matching rules. Per-rule \"exclusive\" overrides this."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:56
+msgid "Display"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:59
+msgid "Sale Badge"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:62
+msgid "Show \"SALE\" text"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:63
+msgid "Show percentage off"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:64
+msgid "No badge"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:69
+msgid "Sale Badge Display Mode"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:72
+#: src/Admin/SettingsTab.php:126
+msgid "Automatic only"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:73
+#: src/Admin/SettingsTab.php:127
+msgid "Shortcode only"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:74
+#: src/Admin/SettingsTab.php:128
+msgid "Automatic + shortcode"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:76
+msgid "Use \"Shortcode only\" for page builders/blocks to avoid duplicate badge placement."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:80
+msgid "Show Sale Badge on Shop/Archive Pages"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:84
+msgid "Automatically show the Smart Discounts sale badge in product loops."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:89
+msgid "Show Sale Badge on Single Product Page"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:93
+msgid "Automatically show the Smart Discounts sale badge on the single product page."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:98
+msgid "Badge Text"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:101
+msgid "Text for \"sale\" badge style."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:105
+msgid "Percent Badge Text"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:108
+msgid "Use {percent} as placeholder. Example: {percent}% OFF"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:112
+msgid "Badge Shortcode"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:114
+msgid "To display the sale badge in a custom location, use the shortcode:"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:116
+msgid "Use in product templates/builders (including archive loops) to render the Smart Discounts sale badge for the current product context."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:118
+msgid "Use product_id when the shortcode is rendered outside a product context."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:119
+#: src/Admin/SettingsTab.php:166
+msgid "Uncheck the automatic options above or switch display mode to \"Shortcode only\" to avoid compatibility issues."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:123
+msgid "Savings Display Mode"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:130
+msgid "Use \"Shortcode only\" for page builders/blocks to avoid duplicate savings messages."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:134
+msgid "Show Savings Display on Cart Page"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:138
+msgid "Automatically show \"You saved\" in cart totals."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:143
+msgid "Show Savings Display on Checkout Page"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:147
+msgid "Automatically show \"You saved\" in checkout totals."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:152
+msgid "Savings Text"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:155
+msgid "Use {amount} as placeholder. Example: You save {amount}!"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:159
+msgid "Savings Shortcode"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:161
+msgid "To display the savings message in a custom location, use the shortcode:"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:163
+msgid "Render the \"You save\" message as inline markup for page builders or custom templates."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:165
+msgid "Use row layout only when output is inside WooCommerce totals table markup (cart/checkout totals table)."
+msgstr ""
+
+#: src/Admin/SettingsTab.php:171
+msgid "Advanced"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:174
+msgid "Logging"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:178
+msgid "Disable WooCommerce logging"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:183
+msgid "Uninstall"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:187
+msgid "Delete all data when plugin is uninstalled"
+msgstr ""
+
+#: src/Admin/SettingsTab.php:189
+msgid "WARNING: This will permanently delete all discount rules and usage data."
+msgstr ""
+
+#: src/Discount/BulkPricing.php:74
+msgid "Multiple volume-pricing rules are available for this product."
+msgstr ""
+
+#: src/Discount/BulkPricing.php:79
+msgid "Volume Pricing"
+msgstr ""
+
+#. translators: %s: discount rule title
+#: src/Discount/BulkPricing.php:83
+#, php-format
+msgid "Volume Pricing: %s"
+msgstr ""
+
+#: src/Discount/BulkPricing.php:92
+msgid "Quantity"
+msgstr ""
+
+#: src/Discount/BulkPricing.php:93
+msgid "Price Each"
+msgstr ""
+
+#: src/Discount/BulkPricing.php:94
+msgid "Savings"
+msgstr ""
+
+#. translators: %s: discount rule title
+#: src/Discount/CartDiscount.php:177
+#, php-format
+msgid "Discount: %s"
+msgstr ""
+
+#: src/Frontend/SavingsDisplay.php:105
+msgid "Your Savings"
+msgstr ""
+
+#: src/Frontend/Shortcode.php:59
+msgid "No active deals at this time."
+msgstr ""
+
+#. translators: %s: expiration date
+#: src/Frontend/Shortcode.php:74
+#, php-format
+msgid "(Ends: %s)"
+msgstr ""
+
+#. translators: %s: percentage value
+#: src/Frontend/Shortcode.php:218
+#, php-format
+msgid "%s%% off"
+msgstr ""
+
+#. translators: %s: fixed amount
+#: src/Frontend/Shortcode.php:222
+#, php-format
+msgid "%s off"
+msgstr ""
+
+#. translators: %d: number of pricing tiers
+#: src/Frontend/Shortcode.php:227
+#, php-format
+msgid "Volume pricing with %d tiers"
+msgstr ""
+
+#: src/Frontend/Shortcode.php:230
+msgid "Discount based on cart total"
+msgstr ""
+
+#. translators: %s: percentage value
+#: src/Frontend/Shortcode.php:234
+#, php-format
+msgid "%s%% off selected categories"
+msgstr ""
