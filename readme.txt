@@ -1,10 +1,10 @@
 === Beltoft Smart Discounts for WooCommerce ===
 Contributors: beltoftnet
 Tags: woocommerce, discount, pricing, bulk pricing, sale
-Requires at least: 6.0
-Tested up to: 6.9
+Requires at least: 6.2
+Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,6 +98,9 @@ No. Rules are loaded once per request and cached. The plugin uses efficient data
 Yes. The plugin declares full compatibility with WooCommerce High-Performance Order Storage.
 
 == Changelog ==
+
+= 2.0.1 =
+- Tested with WordPress 7.0.
 
 = 2.0.0 =
 * Complete rebrand to Beltoft Smart Discounts for WooCommerce

@@ -35,7 +35,7 @@ Powerful dynamic discount rules for WooCommerce — percentage, fixed, bulk/quan
 
 ### Requirements
 
-- WordPress 6.0 or higher
+- WordPress 6.2 or higher
 - WooCommerce 8.0 or higher
 - PHP 7.4 or higher
 
@@ -78,6 +78,10 @@ Yes. Each rule has optional start and end dates. The rule only applies during th
 When creating a Percentage or Fixed discount rule, set the "Applies To" dropdown to "Specific Categories" and select the categories you want to target.
 
 ## Changelog
+
+### 2.0.1
+
+- Tested with WordPress 7.0.
 
 ### 2.0.0
 - Complete rebrand to Beltoft Smart Discounts for WooCommerce

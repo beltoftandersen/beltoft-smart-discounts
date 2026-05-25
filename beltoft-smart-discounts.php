@@ -1,10 +1,10 @@
 <?php
 /**
  * Plugin Name:       Beltoft Smart Discounts for WooCommerce
- * Plugin URI:        https://beltoft.net/plugins/beltoft-smart-discounts/
+ * Plugin URI:        https://beltoft.net/
  * Description:       Dynamic discount rules for WooCommerce — percentage, fixed, bulk tiers, cart-total, and category pricing.
- * Version:           2.0.0
- * Requires at least: 6.0
+ * Version:           2.0.1
+ * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            beltoft.net
  * Author URI:        https://beltoft.net/
@@ -36,7 +36,7 @@ spl_autoload_register( function ( $class ) {
 } );
 
 /* ── Constants ────────────────────────────────────────────────── */
-define( 'BSDISC_VERSION', '2.0.0' );
+define( 'BSDISC_VERSION', '2.0.1' );
 define( 'BSDISC_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BSDISC_URL', plugin_dir_url( __FILE__ ) );
 define( 'BSDISC_BASENAME', plugin_basename( __FILE__ ) );
